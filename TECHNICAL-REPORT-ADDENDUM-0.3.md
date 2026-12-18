@@ -80,10 +80,10 @@ areas a version has a result for. 0.3.0 runs the 0.2.2 model, so its column is t
 | Change what is there (841) | 58.8 | 65.4 |
 | Camera, light, text, finish (377) | 6.8 | 96.6 |
 | Make it move (30) | 53.3 | 43.3 |
-| Blender tools (108) | 19.0 | 21.5 |
+| Blender tools (108) | 10.4 | 11.7 |
 | Talk (344) | 85.7 | 96.4 |
 | Picture to scene (24) | – | 66.7 |
-| **Overall** | **51.0** (8 areas) | **65.7** (9 areas) |
+| **Overall** | **50.0** (8 areas) | **64.6** (9 areas) |
 
 Picture to scene uses 24 fixed reference pictures made in Blender (balls, trees, cars, a table, chairs, a snowman, a house, boxes, a bench, a lamp, a flower, a pumpkin, a dog, a vase and primitives in several colours and counts). An item is right when the built scene has the right thing,
 count and colour: thing 75.0 %, count 66.7 %, colour 79.2 %, all three 66.7 %. The whole-scene items (the Christmas

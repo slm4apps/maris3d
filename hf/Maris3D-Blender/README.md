@@ -146,7 +146,7 @@ Wikipedia (`wikimedia/wikipedia`, `20231101.simple`), CC BY-SA 3.0 and GFDL.
 - **0.3.0:** The same model files as 0.2.2; the app is new. Optional **picture input**: `maris3d install --vision`
   adds a small vision model (SmolVLM 500M, downloaded from Hugging Face, not part of these files); pick a picture and
   Maris3D builds from it. Voice input in English or, with `--voice-lang multi`, in many languages. On SLM4Apps SceneBench 1.0 (4,269 items in
-  10 areas) 0.3.0 scores 65.7 overall; see Results.
+  10 areas) 0.3.0 scores 64.6 overall; see Results.
 
 ![a picture of two trees, and the two trees Maris3D built from it with the picture button](figures/picture-input.png)
 
@@ -202,7 +202,7 @@ The strongest areas are below; the overall score is the mean of all 9 areas 0.3.
 | Camera, light, text, finish (377) | 96.6 |
 | Talk (344) | 96.4 |
 | Picture to scene (24 reference pictures): thing, count and colour right | 66.7 |
-| **Overall** (mean of 9 areas) | **65.7** |
+| **Overall** (mean of 9 areas) | **64.6** |
 
 Every area, side by side with 0.2.1: [BENCHMARKS](https://github.com/slm4apps/maris3d/blob/main/docs/BENCHMARKS.md).
 

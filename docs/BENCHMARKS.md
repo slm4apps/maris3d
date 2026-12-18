@@ -15,10 +15,10 @@ with the 0.3.0 app.
 | Change what is there (841) | 58.8 | 65.4 |
 | Camera, light, text, finish (377) | 6.8 | 96.6 |
 | Make it move (30) | 53.3 | 43.3 |
-| Blender tools (108) | 19.0 | 21.5 |
+| Blender tools (108) | 10.4 | 11.7 |
 | Talk (344) | 85.7 | 96.4 |
 | Picture to scene (24) | – | 66.7 |
-| **Overall** | **51.0** (8 areas) | **65.7** (9 areas) |
+| **Overall** | **50.0** (8 areas) | **64.6** (9 areas) |
 
 - **Picture to scene** (new in 0.3.0): 24 fixed reference pictures (balls, trees, cars, a table, chairs, a snowman, a house, boxes, a bench, a lamp, a flower, a pumpkin, a dog, a vase and
   primitives in several colours and counts). The picture step names what it shows, the model builds it; an item is

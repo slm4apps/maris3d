@@ -2,6 +2,10 @@
 
 All notable changes. Release numbers are public versions (v0.1, v0.2 ...), kept as git tags and Hugging Face revisions.
 
+## Corrections - 2026-12-19
+- Blender tools scores corrected: a counting error doubled them. Tools area 10.4 (0.2.1) and 11.7 (0.3.0); overall 50.0 and 64.6.
+- SceneBench 1.0 is public: [GitHub](https://github.com/slm4apps/scenebench) and [Hugging Face](https://huggingface.co/datasets/slm4apps/scenebench).
+
 ## [0.3.0] - 2026-11-22
 - **Preview: Maris3D SLM Blender Tiny 0.02B** on Hugging Face (tag `tiny-0.02b-preview`): 24.5 M parameters, trained
   from scratch, one 50 MB GGUF. Not used by the app yet; the installer keeps installing the 0.5B.

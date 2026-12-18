@@ -38,10 +38,10 @@ SLM4Apps SceneBench 1.0: 4,269 items in 10 areas, each with a gold answer, score
 | Change what is there (841) | 65.4 |
 | Camera, light, text, finish (377) | 96.6 |
 | Make it move (30) | 43.3 |
-| Blender tools (108) | 21.5 |
+| Blender tools (108) | 11.7 |
 | Talk (344) | 96.4 |
 | Picture to scene (24 reference pictures): thing, count and colour right | 66.7 |
-| **Overall** (mean of 9 areas) | **65.7** |
+| **Overall** (mean of 9 areas) | **64.6** |
 
 The 51-request demo replay through the 0.3.0 app in Blender: 0 failed requests. Every area side by side with 0.2.1,
 and the held-out sets of 0.2: [BENCHMARKS.md](BENCHMARKS.md).
