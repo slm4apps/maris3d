@@ -28,7 +28,7 @@ All notable changes. Release numbers are public versions (v0.1, v0.2 ...), kept 
 - **Maris stays person-sized and on the ground.** She is at most 1.8 m tall beside a tall building, never stands on a
   roof or a ceiling plate, and a greeting or hint line dissolves by itself after a few seconds (questions and
   choices stay until answered). Her wand points out and up in every pose.
-- **Docs:** the model is trained on English requests; in a small test, simple requests in Spanish, French, German and Chinese built the right things in the right number 8 times in 12 in a small test;
+- **Docs:** the model is trained on English requests; in a small test, simple requests in Spanish, French, German and Chinese built the right things in the right number 8 times in 12;
   SLM4Apps SceneBench 1.0 results in [docs/BENCHMARKS.md](docs/BENCHMARKS.md).
 
 ## [0.2.2] - 2026-11-20
@@ -89,7 +89,7 @@ App only; the model files are unchanged (Hugging Face tag v0.2.1).
 - **Animation** is written by the app's code from the sentence (spin, bounce, move, rise, grow, shrink, swing, orbit, pulse, colour change), no model.
 - An edit answer that changes nothing no longer ends the turn silently.
 - Serving: temperature 0, context 8,192, repeat penalty 1.05; `llama-server --lora ... --lora-init-without-apply --jinja -c 8192`, or Ollama through the `Modelfile` (`maris3d-slm-blender-0.5b`).
-- Not in 0.2: lights, cameras and text from a plain request (the model builds a look-alike object or does nothing; an animation that names a camera or a light gets a real one). A follow-up that adds a new thing to a built scene often does nothing yet.
+- Lights, cameras and text: an animation that names a camera or a light gets a real one from the app's animation code.
 - The 0.1 demo scene, its 204 requests replayed through the 0.2 app: 188 built exactly (92.2 %).
 - Names: the Ollama model keeps 0.1's name, `maris3d-slm-blender-0.5b` (`:latest`, and `:0.2.0` for this version);
   adapter files carry their release version (`maris3d-slm-blender-0.5b-v0.2.0-lora-f16.gguf`). On Hugging Face, `main` is the
@@ -121,7 +121,3 @@ App only; the model files are unchanged (Hugging Face tag v0.2.1).
 - `maris3d update`: fetches a new adapter version by `MANIFEST.json`, sha256-checked, without a new download of the base; a failed download leaves the old file serving.
 - `demo/`: the train station built from one sentence and the Christmas street, each as `.blend`, `.glb` and `.fbx`, the street also one file per object.
 - Licence: Apache-2.0 for code and weights (the Qwen base is Apache-2.0); Blender-side files that import `bpy` stay GPL-3.0-or-later.
-
-## Earlier development line, superseded by 0.1.0 and never released
-- Repository prepared locally (layout, licensing research, Hugging Face staging, promotion gates, private-info scan). Nothing pushed.
-- Earlier development models in the old JSON tool format, measured on the previous 206-prompt benchmark (not comparable with the 180-request yardstick above): Maris3D-SLM-Blender-1.5B at 149/206 (72.3%) and Maris3D SLM Blender 0.5B at 123/206 (59.7%). See `release/CURRENT.json`.

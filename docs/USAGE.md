@@ -79,4 +79,4 @@ Blender code.
 
 ## Notes
 - Generated scenes run as Python inside Blender with your permissions: use a scratch session and keep the MCP and live ports on localhost.
-- The model answers in words, so it does not know your Blender's API; the compiler targets Blender 5.2.
+- The model answers in words; the compiler targets the Blender 5.2 API.

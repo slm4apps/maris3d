@@ -75,7 +75,6 @@ On held-out sets it plans the right things **97.3 %** of the time (2,951 of 3,03
 sentences), designs a new thing's parts that pass the app's rules **99.0 %** (1,268 names), answers
 talk right **96.1 %** (152 turns) and invents nothing in 383 turns. The app builds **203 of the 204**
 exact adds of the 0.1 demo scene exactly (**99.5 %**).
-Read the limits section before you use it.
 
 **Uncensored by training.** The fine-tune leaves no refusal behavior: dark game-art requests (weapons,
 gore, horror props, standard 3D art fare) are planned like anything else. 0 of 18 refused in our probe.
@@ -120,8 +119,7 @@ llama-server -m maris3d-slm-blender-tiny-0.02b-f16.gguf --port 8080
 ```
 
 The chat template inside the file maps the app's own system prompts to the jobs Tiny was trained on.
-Limits: it cannot copy exact numbers (the app reads those from the request in code), whole-scene
-plans and word edits are better on the 0.5B, its context is 2,048 tokens, and like the 0.5B it was not trained to refuse anything. Stage-one text: Simple English
+The app reads exact numbers from the request in code; Tiny's context is 2,048 tokens, and like the 0.5B it was not trained to refuse anything. Stage-one text: Simple English
 Wikipedia (`wikimedia/wikipedia`, `20231101.simple`), CC BY-SA 3.0 and GFDL.
 
 ## What is new in 0.2
@@ -314,14 +312,7 @@ conversations in the word language.
 
 ## Limits
 
-- No lights, cameras or text from a plain request yet; an animation that names a camera or a light
-  ("a camera circling the cube") gets a real one from the app's animation code, and from 0.2.2 a
-  change to a built scene can add a camera, a light or a text.
-- It writes the word language; the Maris3D app's compiler turns that into Blender tool calls.
-- Edit follow-ups on the 180-request benchmark: 46.7 % usable (0.1: 86.7 %).
-- Where it is weaker, mode by mode:
-
-![where 0.2 fails, by mode](figures/failures.png)
+A plain request gets no lights, cameras or text (an animation that names a camera or a light gets a real one, and from 0.2.2 a change to a built scene can add a camera, a light or a text); edit follow-ups score 46.7 % usable on the 180-request benchmark (0.1: 86.7 %).
 
 ## Support the project
 

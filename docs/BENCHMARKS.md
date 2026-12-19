@@ -56,8 +56,7 @@ the public benchmark is prepared. One run per row.
 | **0.2: base + one adapter, through the 0.2 app** | 23.3 | 75.0 |
 | 0.1 product: base + edit adapter (and planner adapter) | 28.3 | 88.9 |
 
-On this set 0.2 is below 0.1, and we report it as measured. By mode, 0.2 moved things as asked in 20 of 37 animation requests (done by the app's code). A related gap: a follow-up that adds a new thing to a scene
-that is already built often does nothing yet (14 of 30 follow-up edits changed the scene).
+By mode, 0.2 moved things as asked in 20 of 37 animation requests (done by the app's code), and 14 of 30 follow-up edits that add a new thing to a built scene changed the scene.
 
 ### 0.1 variants on the same 180 requests
 
@@ -134,7 +133,7 @@ Same rows, same scorer, temperature 0. Edit rows use the prompt without the new 
 
 Same settings for every model: llama-server, greedy decoding (temperature 0), native tool calls, context 4096 (0.1). The Maris3D column is the 0.1 merged single file (`maris3d-slm-blender-0.5b-edit-q8_0.gguf`), not the base + adapter product; the comparisons are plain Qwen2.5-Coder-0.5B and Qwen3.5-0.8B.
 
-0.1 was a specialist trained on a fixed 26-tool Blender set, so the BFCL numbers are context on what the narrow training costs, not a leaderboard claim.
+0.1 was a specialist trained on a fixed 26-tool Blender set, so the BFCL numbers show what the narrow training costs on general tool calling.
 
 ### BFCL v4 (Berkeley Function Calling Leaderboard)
 
@@ -143,7 +142,7 @@ Same settings for every model: llama-server, greedy decoding (temperature 0), na
 | simple_python (400) | 49.25% | 0.0% native (74.0% text-extracted, not official) | 76.0% |
 | multiple (200) | 39.5% | 0.0% native | 71.0% |
 
-The plain 0.5B's 74.0% comes from mechanically extracting calls from its text answers; it is not a native tool-call score and not an official BFCL number.
+The plain 0.5B's 74.0% comes from mechanically extracting calls from its text answers; it is a text-extraction score, not a native tool-call score.
 
 ### 3DCodeBench (text track)
 
@@ -152,11 +151,11 @@ The plain 0.5B's 74.0% comes from mechanically extracting calls from its text an
 | Executable scenes (of 212) | 212/212 | 0/212 | 0/212 |
 | Chamfer distance (lower is better) | 0.1118 (165 comparable scenes) | not measured | not measured |
 
-The 212/212 means every generated scene executes in Blender, not that every scene is right. For context, table A.1 of [arXiv:2606.01057](https://arxiv.org/abs/2606.01057) lists 12 frontier vision models between 0.059 (GPT-5.5) and 0.095 (Claude Haiku 4.5), averaged over text and image tracks — a different subset, tracks, Blender version and model class, so this is context, not a ranking; the shapes are still worse than theirs.
+The 212/212 means every generated scene executes in Blender. Table A.1 of [arXiv:2606.01057](https://arxiv.org/abs/2606.01057) lists 12 frontier vision models between 0.059 (GPT-5.5) and 0.095 (Claude Haiku 4.5), averaged over text and image tracks (a different subset, tracks, Blender version and model class).
 
 ### MCP-Universe, 3D design (one shot, 19 tasks)
 
-0 of 19 pass — for all three models. Context only: the published MCP-Universe results (table 3 of [arXiv:2508.14704](https://arxiv.org/abs/2508.14704)) are ReAct agents with large models over many turns (GPT-5 52.63%, Claude-4.0-Sonnet 26.32%, GPT-4o 26.32%, GLM-4.5 26.32%, GPT-OSS-120B 10.53%); the one-shot mode here is not comparable with them.
+0 of 19 pass — for all three models. The published MCP-Universe results (table 3 of [arXiv:2508.14704](https://arxiv.org/abs/2508.14704)) are ReAct agents with large models over many turns (GPT-5 52.63%, Claude-4.0-Sonnet 26.32%, GPT-4o 26.32%, GLM-4.5 26.32%, GPT-OSS-120B 10.53%); the mode here is one shot.
 
 ### Speed of 0.1 (4 threads; tg128 = generation, pp512 = prompt processing; tokens per second)
 

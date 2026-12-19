@@ -11,7 +11,7 @@ Only the latest release on the default branch and the latest Hugging Face revisi
 
 ## Reporting a vulnerability
 Use GitHub private vulnerability reporting (Security tab, "Report a vulnerability"). Please do not open a public issue for a vulnerability. Expect an
-acknowledgement within 7 days (target, not a guarantee).
+acknowledgement within 7 days.
 
 ## Secrets
 Never commit tokens or keys. `scripts/scan_private.py` runs in CI and before every release commit and fails on common secret patterns.

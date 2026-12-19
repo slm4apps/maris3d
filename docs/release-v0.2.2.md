@@ -38,10 +38,9 @@ Held-out sets the model never trained on, scored by outcome through the app's ow
 With the new change words in the prompt (150 held-out rows each): the whole sentence planned right 82.0 %, parts pass the app's rules 100 %, talk right 96.7 %.
 Every set for 0.2.1 and 0.2.2 side by side, and what each test measures: [BENCHMARKS.md](BENCHMARKS.md).
 
-## What it cannot do
+## Scope
 
-The limits of 0.2 still hold; see [release-v0.2.md](release-v0.2.md) and [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md). No lights, cameras or text from a plain request yet; from 0.2.2
-a change to a built scene can add a camera, a light or a text.
+From 0.2.2 a change to a built scene can add a camera, a light or a text. Scope and safety notes: [release-v0.2.md](release-v0.2.md), [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md).
 
 ## How to run it
 
@@ -57,6 +56,6 @@ press **Run**, or press the mic button and say it. Weights: [slm4apps/Maris3D-Bl
 
 ## How you can help
 
-Use it on real work and report where it breaks: send the sentence, what you expected and what the panel said. Failures from real work are worth more than another benchmark number.
+Use it on real work and send the sentence, what you expected and what the panel said.
 
 Everything ships under Apache-2.0: code and weights (the Qwen base is Apache-2.0), docs included. The Blender add-on files that import `bpy` are GPL-3.0-or-later, because Blender's API is GPL.

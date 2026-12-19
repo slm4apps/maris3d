@@ -46,11 +46,10 @@ SLM4Apps SceneBench 1.0: 4,269 items in 10 areas, each with a gold answer, score
 The 51-request demo replay through the 0.3.0 app in Blender: 0 failed requests. Every area side by side with 0.2.1,
 and the held-out sets of 0.2: [BENCHMARKS.md](BENCHMARKS.md).
 
-## What it cannot do
+## Scope
 
-The limits of 0.2 still hold; see [release-v0.2.md](release-v0.2.md) and
-[SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md). Picture input works best on a picture of one kind of thing;
-it does not copy a whole scene or its layout.
+Picture input suits a picture of one kind of thing. Scope and safety notes: [release-v0.2.md](release-v0.2.md) and
+[SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md).
 
 ## How to run it
 
@@ -70,8 +69,8 @@ Details: [USAGE.md](USAGE.md).
 
 ## How you can help
 
-Use it on real work and report where it breaks: send the sentence (or the picture), what you expected and what the
-panel said. Failures from real work are worth more than another benchmark number.
+Use it on real work and send the sentence (or the picture), what you expected and what the
+panel said.
 
 Everything ships under Apache-2.0: code and weights (the Qwen base is Apache-2.0), docs included. The Blender add-on
 files that import `bpy` are GPL-3.0-or-later, because Blender's API is GPL. SmolVLM-500M-Instruct and the whisper.cpp

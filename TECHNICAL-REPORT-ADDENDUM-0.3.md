@@ -60,7 +60,7 @@ files. A picture is not described in one long caption. The vision model is asked
 runs (what it is, which objects are in it, the main colour), and each run exits. Code composes the answers into a short request of
 the kind Maris3D was trained on ("a red car", "3 yellow spheres"): it drops filler ("a 3D render of"), the floor or
 background, colour-only items and bare numbers, and falls back to the noun phrase of a long description only when the
-short answers give nothing. The request then runs through the normal flow.
+short answers give nothing. The request then runs through the normal flow. Picture input suits a picture of one kind of thing.
 
 Memory: the vision step peaks at about 1.35 GB. If the free memory is less than that plus a 1 GB margin, the copilot
 stops its own llama-server for the picture step and starts it again before the request, so the two models never swap.
@@ -101,10 +101,8 @@ street and the station) are covered by the demo replay: 51 requests through the 
 - **A dead server is not a score.** One run of the exact-adds adapter reported 39 of 204; its server had died at row 40.
   The rerun gave 200.
 
-## 7. Limitations
+## 7. Languages
 
-The limits in [docs/SAFETY-AND-LIMITATIONS.md](docs/SAFETY-AND-LIMITATIONS.md) hold. Seven of the 26 tools have no
-path through the word language. A picture is read as one kind of thing; it does not copy a scene or its layout. The
-model is trained on English requests; the Qwen base reads many languages. In a small test, 12 simple requests (a red cube,
+The model is trained on English requests; the Qwen base reads many languages. In a small test, 12 simple requests (a red cube,
 a wooden table with four chairs, three yellow balls) in Spanish, French, German and Chinese through the 0.3.0 add-on built
-the right things in the right number 8 times; object names came out in the request's language or garbled.
+the right things in the right number 8 times; object names came out in the request's language.

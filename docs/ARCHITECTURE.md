@@ -22,7 +22,7 @@
 3. The compiler turns the words into Blender tool calls and the executor runs them.
 4. The scene is read back and checked; the panel says what was built or changed.
 
-Lights, cameras and text have no words in the 0.2 vocabulary yet; such a request gets a look-alike object (a lamp, a sign with a blank panel) or nothing. The animation code adds a real camera or light when an animation names one.
+Lights, cameras and text have no words in the 0.2 vocabulary; a plain request for one gets a look-alike object (a lamp, a sign with a blank panel). The animation code adds a real camera or light when an animation names one.
 
 ## Safety
 Face budget per object and per scene in the live add-on, a time limit per call, a fixed screenshot path chosen by the server, one persistent timer on the Blender main thread, a lock around the socket, lazy reconnect.

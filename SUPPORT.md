@@ -11,5 +11,3 @@
 
 Before you ask: [docs/FAQ.md](docs/FAQ.md), [docs/USAGE.md](docs/USAGE.md),
 [docs/SAFETY-AND-LIMITATIONS.md](docs/SAFETY-AND-LIMITATIONS.md).
-
-This is a small project run in spare time. Issues are read; an answer can take a few days.

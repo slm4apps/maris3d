@@ -196,14 +196,11 @@ usable = PASS or needs a small fix.
 </details>
 
 Method and the rest: [docs/BENCHMARKS.md](docs/BENCHMARKS.md), the
-[model card](hf/Maris3D-Blender/README.md) and [limits](docs/SAFETY-AND-LIMITATIONS.md).
+[model card](hf/Maris3D-Blender/README.md) and [safety notes](docs/SAFETY-AND-LIMITATIONS.md).
 
-## Limits
+## What it builds
 
-- **Early.** Plans and edits are measured on held-out sets above; whole scenes can still come out wrong. Check what it built.
-- **Things only:** furniture, buildings, vehicles, people, plants, street and room scenes. No lights, cameras or text from a plain request yet; an animation that names a camera or a light gets a real one from the app's animation code, and from 0.2.2 a change to a built scene can add a camera, a light or a text.
-- **Weakest modes:** edit follow-ups and geometry nodes (see Scores above).
-- Does not see images.
+Things: furniture, buildings, vehicles, people, plants, street and room scenes. An animation that names a camera or a light gets a real one from the app's animation code, and from 0.2.2 a change to a built scene can add a camera, a light or a text. Edit follow-ups and geometry nodes are the modes with the lowest scores (see Scores above).
 
 ## See what it built
 

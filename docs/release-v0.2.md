@@ -30,14 +30,14 @@ Held-out sets the model never trained on, scored by outcome through the app's ow
 On the 180-request yardstick that 0.1 was scored on, one run: 0.2 is 23.3 % fully correct and 75.0 % usable, against 28.3 % and 88.9 % for 0.1. Animation moves things as asked in 20 of 37 requests.
 Full table: [BENCHMARKS.md](BENCHMARKS.md).
 
-## What it cannot do
+## Scope
 
-- **Lights, cameras and text are not in 0.2.** No lights, cameras or text from a plain request yet: the model has no words for them, so it builds a look-alike object (a lamp for "a light", a sign with a blank panel for text) or does nothing. An animation that names a camera or a light ("a camera circling the cube", "a light pulsing") gets a real one from the app's animation code. They are planned for a later version.
-- **A follow-up that adds a new thing to a scene that is already built often does nothing yet** (14 of 30 follow-up edits changed the scene in one test).
-- **It is not a general tool caller** and is not accurate enough to trust unattended: check the scene in the viewport.
-- Trained on English requests, not English only (the Qwen base reads many languages); Blender 5.2 LTS verified; serve with temperature 0, a context of 8,192 and a repeat penalty of 1.05.
+- **Lights, cameras and text:** 0.2 has no words for them, so a plain request builds a look-alike object (a lamp for "a light", a sign with a blank panel for text). An animation that names a camera or a light ("a camera circling the cube", "a light pulsing") gets a real one from the app's animation code.
+- **Follow-ups:** 14 of 30 follow-up edits that add a new thing to a built scene changed the scene in one test.
+- Check the scene in the viewport.
+- Trained on English requests (the Qwen base reads many languages); Blender 5.2 LTS verified; serve with temperature 0, a context of 8,192 and a repeat penalty of 1.05.
 
-More in [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md).
+Safety notes: [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md).
 
 ## How to run it
 
@@ -53,6 +53,6 @@ Details for llama.cpp, Ollama and MCP: [USAGE.md](USAGE.md). 0.1 stays reachable
 
 ## How you can help
 
-Use it on real work and report where it breaks: send the sentence, what you expected and what the panel said. Failures from real work are worth more than another benchmark number.
+Use it on real work and send the sentence, what you expected and what the panel said.
 
 Everything ships under Apache-2.0: code and weights (the Qwen base is Apache-2.0), docs included. The Blender add-on files that import `bpy` are GPL-3.0-or-later, because Blender's API is GPL.

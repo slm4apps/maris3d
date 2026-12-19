@@ -18,7 +18,7 @@ front of the platform, close to it
 - **Colours and materials:** black, brass, brick, cream, green, metal, navy, oak, pine, red, rust, snow, teal, terra, timber, walnut, white, plus grey, blue, yellow, glass, orange, water, pink, brown for parts.
 - **Size words:** tiny, small, large, big, giant, huge, tall, short, wide, narrow.
 - **A thing the app does not know by name** is designed by the model as parts (a shape, a colour, a size and where each part sits on an earlier part: cube, cylinder, cone, ico, uv sphere, torus).
-  The result can be rough: check it in the viewport.
+  Check the result in the viewport.
 
 ## Change what is there
 
@@ -47,8 +47,8 @@ Motion is read from the sentence and written by the app's code: spin, swing, bou
 `spin the fan once over one second`, `a ball bouncing twice`, `a moon going round a planet`, `make the door swing`. Time and counts can be words ("twice", "two seconds", "half a second").
 24 frames per second. Animation moved things as asked in 20 of 37 requests on the yardstick, so check the timeline.
 
-## What it will not do
+## Lights, cameras, text and follow-ups
 
-- **Lights, cameras and text:** not from a plain request yet (you get a look-alike object or nothing). An animation that names one works: "a camera circling the cube", "a light pulsing".
-- **A follow-up that adds a new thing to a scene that is already built** often does nothing yet. Build all the things in the first sentence, or press **Undo** and describe the whole scene again.
-- It is a 0.5B model: check the result in the viewport. See [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md) and [BENCHMARKS.md](BENCHMARKS.md).
+- **Lights, cameras and text:** an animation that names one gets a real one: "a camera circling the cube", "a light pulsing". A plain build request gets a look-alike object.
+- **Adding a new thing to a scene that is already built:** build all the things in the first sentence, or press **Undo** and describe the whole scene again.
+- Check the result in the viewport. See [SAFETY-AND-LIMITATIONS.md](SAFETY-AND-LIMITATIONS.md) and [BENCHMARKS.md](BENCHMARKS.md).

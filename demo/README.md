@@ -7,7 +7,7 @@ and `.fbx` for other programs, and the text that was typed to make it.
 |---|---|---|
 | [christmas-street/](christmas-street/README.md) | the street of the demo videos: 31 things, 1,132 objects | 204 one-shape prompts to the model plus 714 rows run by the recording driver, all listed |
 
-Each folder's README says plainly which part the model did and which part code did.
+Each folder's README says which part the model did and which part code did.
 
 ## Tools
 
